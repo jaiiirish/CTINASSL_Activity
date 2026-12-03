@@ -1,0 +1,207 @@
+.topnav {
+  position: sticky;
+  top: 0;
+  background-color: black;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.topnav a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+.topnav a.active {
+  background-color: rgb(202, 110, 125);
+  color: white;
+}
+
+.header{
+  position: relative;
+  width: 100%;
+  height: 170px;
+  overflow: hidden;
+}
+
+.header .header-text{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'Garamond', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  font-size: clamp(1.8rem, 5vw, 4rem);
+  color: whitesmoke;
+  width: 90%;
+  z-index: 1;
+}
+
+.header .header-image{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about-header{
+  text-align: center;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  color: rgb(80, 80, 80);
+  margin: 20px 10px;
+}
+
+.card{
+  border: 1px solid hsl(0, 0%, 69%);
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px hsl(0, 0%, 56%);
+  padding: 20px;
+  margin: 10px;
+  text-align: center;
+  max-width: 250px;
+  display: inline-block;
+  background-color: rgb(252, 228, 232);
+}
+
+.card .card-image {
+    width: 60%;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    margin: 10px;
+    object-fit: cover;
+}
+
+.card .card-title{
+  font-family: Verdana, sans-serif;
+  margin: 0;
+  color: hsl(0, 0%, 21%);
+}
+
+.card .card-text{
+  font-family: monospace, sans-serif;
+  color: rgb(104, 104, 104);
+}
+
+/* Modal Background */
+.modal {
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Modal Content */
+.modal-content {
+    background-color: #fff;
+    width: 90%;
+    max-width: 450px;
+    border-radius: 10px;
+    padding: 25px;
+    position: relative;
+    animation: animatezoom 0.3s;
+}
+
+/* Close Button */
+.close {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: red;
+}
+
+/* Input Containers */
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 0;
+}
+
+/* Input Fields */
+input[type=email],
+input[type=password] {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 5px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Buttons */
+button {
+    background-color: #04AA6D;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Remember Me */
+input[type=checkbox] {
+    margin-right: 8px;
+}
+
+/* Footer */
+.footer {
+    background-color: #f1f1f1;
+    padding: 15px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+}
+
+.cancelbtn {
+    background-color: #f44336;
+}
+
+.psw a {
+    color: #04AA6D;
+}
+
+/* Animation */
+@keyframes animatezoom {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
